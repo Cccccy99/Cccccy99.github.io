@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal homepage of Yi Cheng, an undergraduate student at Huazhong University of Science and Technology.">
+  <title>Yi Cheng</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --text: #1f2933;
+      --muted: #616e7c;
+      --accent: #0b5cad;
+      --border: #e4e7eb;
+      --background: #f5f7fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--background);
+    }
+    .card {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 44px 48px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+    }
+    header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2.1rem;
+      letter-spacing: 0.2px;
+    }
+    .role {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 600;
+    }
+    .affiliation, .location {
+      margin: 2px 0 0;
+      color: var(--muted);
+    }
+    section { margin-top: 28px; }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+    p { margin: 0; }
+    a { color: var(--accent); }
+    a:hover { text-decoration-thickness: 2px; }
+    .links {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .links li { margin: 4px 0; }
+    .links .label {
+      display: inline-block;
+      min-width: 72px;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      body { padding: 24px 14px; }
+      .card { padding: 30px 24px; }
+      h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>Yi Cheng</h1>
+      <p class="role">Undergraduate Student</p>
+      <p class="affiliation">Huazhong University of Science and Technology</p>
+      <p class="location">Wuhan, China</p>
+    </header>
+
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <p>I am an undergraduate student at <a href="https://www.hust.edu.cn/" target="_blank" rel="noopener noreferrer">Huazhong University of Science and Technology</a>.</p>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <ul class="links">
+        <li><span class="label">Email</span><a href="mailto:cy3354802454@gmail.com">cy3354802454@gmail.com</a></li>
+        <li><span class="label">GitHub</span><a href="https://github.com/Cccccy99" target="_blank" rel="noopener noreferrer">github.com/Cccccy99</a></li>
+      </ul>
+    </section>
+
+    <footer>&copy; 2026 Yi Cheng</footer>
+  </main>
+</body>
+</html>
